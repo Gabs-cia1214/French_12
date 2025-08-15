@@ -1,5 +1,5 @@
 html{
- background: linear-gradient(to right, rgb(19, 19, 212), rgb(101, 31, 101));
+ background: linear-gradient(to right, rgb(24, 24, 202), rgb(101, 31, 101));
 
 }
 
@@ -40,3 +40,41 @@ p{
 
 }
 
+h3{
+  color: rgb(199, 184, 184);
+  text-shadow: 
+    -1px -1px 0 black,  
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     1px  1px 0 black;
+    text-align: right;
+    width: 45;
+    height: 85;
+    display: flex;
+    line-height: 1,6;
+}
+
+#btn {
+  background-color: #007bff;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#btn:hover {
+  background-color: #0056b3;
+}
+
+button{
+  display: block;
+  margin: auto;
+  background-color: black;
+  color: aliceblue;
+  
+}
+
+button:hover{
+  background-color: aquamarine;
+}
